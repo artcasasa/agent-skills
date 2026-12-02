@@ -1,6 +1,6 @@
 # Sample test-review report
 
-This is a real run of `test-review` on the verifier's own test suite in this repository, `skills/test-review/verify_results_test.py`. I kept it here so you can see exactly what the skill hands back. The findings are real, and I have not fixed them yet.
+This is a real run of `test-review` on `skills/test-review/verify_results_test.py`, the test suite for `verify_results.py`. Both files come from David Brownell's code-review skill (MIT) and are used here unchanged, as recorded in UPSTREAM.md. I kept the report so you can see exactly what the skill hands back. The findings are real and apply to the upstream code, which this repository does not modify.
 
 ---
 

@@ -12,7 +12,7 @@ Skills for AI coding agents (Claude Code, Cursor, Gemini CLI, GitHub Copilot, Cl
 
 ## See it work
 
-Want to see what you get back? Here is a [sample test-review report](skills/test-review/examples/sample-report.md) from a real run on this repository's own tests. It found 5 issues, including 8 error paths with no test, and I left them in so the report shows real findings.
+Want to see what you get back? Here is a [sample test-review report](skills/test-review/examples/sample-report.md) from a real run. I pointed test-review at the tests for `verify_results.py`, the verifier that comes from David Brownell's code-review skill. It found 5 gaps, such as error paths with no test. They are in the upstream code, so I left them as they are here.
 
 ## Installing a skill
 
